@@ -3,5 +3,16 @@
   "allowed_roles": {
     "1497542634863071242": "VIP Insane Elite",
     "1550988541087981650": "VIP Staff"
+  },
+  "badge_roles": {
+    "1563387298312097883": "Asylum Certified Developer",
+    "1560094822713532457": "Crimson Ward",
+    "1560094823917162526": "Moonlit Ward",
+    "1560094824772796516": "Jade Ward",
+    "1560094826374889484": "Storm Ward"
+  },
+  "warden_id": "489906044802433047",
+  "grants": {
+    "badge_bug": []
   }
 }

@@ -51,6 +51,10 @@ New to AsylumRP? Watch how to download, install and run it:
 - 🎨 **Themes:** Asylum (neon), Dark and Light
 - 🖥️ **Runs quietly:** minimizes to the tray, reconnects automatically and can start with Windows
 
+### 🆕 New in v3.8.0
+- 🏅 **Badges:** unlock and collect badges, then **wear one on your Discord status** (it shows as your activity icon). Earn them by using AsylumRP (First Dose, streaks, saving videos, raising your pet), get them from your Anime Asylum roles (Insane Elite, Staff, your Ward), or receive hand-awarded ones. Show your badge anywhere with `{badge}`.
+- 💊 **Pill Machine:** one free daily spin on a themed slot machine — match pills to win, collect cosmetic **titles** (show them with `{title}`), and hit three 💎 for the **JACKPOT** (which unlocks the Jackpot badge).
+
 ### 🆕 New in v3.7.0
 - 🏰 **Asylum Hub:** a live Anime Asylum dashboard right in the app — member count, who's online, who's in voice, your latest announcement, and one-click join. Powered by Discord's public server widget (no login, read-only).
 - 👻 **Virtual Patient:** adopt a little Asylum companion, keep it fed and happy, and watch it level up and evolve. Neglect it and it gets sick — but it can always be nursed back. Show it in your status with `{pet}`, `{pet_mood}` and `{pet_level}`.
